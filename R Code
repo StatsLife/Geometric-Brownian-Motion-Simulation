@@ -1,15 +1,15 @@
 #Loading the ggplot2 package:
 library(ggplot2)
 
-# Setting the exponent k to 10, defining the number of steps as 2^(10):
+# Setting the exponent k to 10:
 k <- 10
 # Generating a sequence of time points from 0 to 1 with step size of 2^(-k):
 t_seq <- seq(0, 1, by = 1/2^k)
 # Calculating the duration of each time step (dt):
 dt <- 1/2^k
-# Defining the constant drift rate (mu) of the stock, representing expected return:
+# Defining the constant drift rate (mu) of the stock:
 mu <- 0.05
-# Defining the volatility parameter (sigma), representing the stock's risk or price fluctuations:
+# Defining the volatility parameter (sigma):
 sigma <- 0.2
 # Setting the initial stock price (S0) at time t = 0:
 S0 <- 100
